@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AbdullohIA — shaxsiy AI yordamchi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="pattern-strip" aria-hidden="true"></div>
+
+<!-- ============ CHAT EKRANI ============ -->
+<main id="chatScreen" class="chat-screen">
+  <header class="chat-header">
+    <div class="brand brand--compact">
+      <span class="brand-mark">尼</span>
+      <h1>AbdullohIA</h1>
+    </div>
+  </header>
+
+  <section id="messages" class="messages">
+    <p class="empty-hint">Salom! Savolingizni yozing — men AbdullohIA, sizga yordam beraman.</p>
+  </section>
+
+  <form id="chatForm" class="chat-input-bar">
+    <input type="text" id="chatInput" placeholder="Savolingizni yozing..." autocomplete="off" required />
+    <button type="submit" class="primary-btn send-btn">Yuborish</button>
+  </form>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
